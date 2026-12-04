@@ -57,6 +57,17 @@ export default function ProjectModal({ project, onClose }) {
             <X className="h-5 w-5" />
           </button>
         </div>
+        {project.liveUrl && (
+  <a
+    href={project.liveUrl}
+    target="_blank"
+    rel="noreferrer"
+    className="inline-flex items-center gap-1.5 rounded-xl border border-cyan-500/30 bg-cyan-500/10 px-3 py-2 text-xs font-semibold text-cyan-300 hover:bg-cyan-500/20 transition"
+  >
+    Open Live Site
+    <ExternalLink className="h-4 w-4" />
+  </a>
+)}
 
         <p className="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed">
           {project.overview}
