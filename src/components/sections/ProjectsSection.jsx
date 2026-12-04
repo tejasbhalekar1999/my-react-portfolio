@@ -107,6 +107,17 @@ export default function ProjectsSection({ onSelectProject }) {
                     Inspect Architecture & Contributions
                     <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </button>
+                  {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-cyan-500/30 bg-cyan-500/10 px-3 py-2 text-xs font-semibold text-cyan-300 hover:bg-cyan-500/20 transition"
+                  >
+                    Open Live Site
+                    <ExternalLink className="h-4 w-4" />
+                  </a>
+          )}
                 </div>
               </SpotlightCard>
             </RevealOnScroll>
