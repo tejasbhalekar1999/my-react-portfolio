@@ -236,6 +236,6 @@ export const CERTIFICATIONS = [
   {
     title: 'Advanced React',
     issuer: 'Coursera',
-    url: 'https://www.coursera.org/account/accomplishments/specialization/IRKGTXFT0E9I',
+    url: 'https://www.coursera.org/account/accomplishments/specialization/certificate/IRKGTXFT0E9I',
   },
 ];
