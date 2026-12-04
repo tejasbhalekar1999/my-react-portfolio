@@ -162,6 +162,25 @@ export const PROJECTS = [
     ],
     tech: ['Next.js', 'React', 'Headless CMS APIs', 'Responsive Web Design'],
   },
+  {
+    id: 'interactive-react-portfolio',
+    title: 'Interactive Developer Portfolio',
+    client: 'Tejas Bhalekar',
+    category: 'Portfolio',
+    featured: true,
+    accent: 'from-cyan-400 via-sky-500 to-violet-500',
+    liveUrl: 'https://my-react-portfolio-i8hjdsbaa-tejas-bhalekars-projects.vercel.app/#experience',
+    shortDescription:
+      'Modular React portfolio featuring a canvas particle background, 3D tilt spotlight cards, kinetic role animations, filterable FinTech projects, and WCAG accessibility.',
+    overview:
+      'Component-driven React portfolio built to showcase 4+ years of frontend engineering across banking platforms, financial calculators, and accessible UI workflows.',
+    highlights: [
+      'Structured with reusable UI components, custom hooks for scroll progress and typing effects, and a single CV data source.',
+      'Includes interactive category filtering, a keyboard-dismissible project modal, and one-click contact copying.',
+      'Deployed on Vercel with responsive layouts and accessible navigation.',
+    ],
+    tech: ['React', 'Vite', 'Tailwind CSS', 'Lucide React', 'Vercel'],
+  },
 ];
 
 export const SKILL_CATEGORIES = [
