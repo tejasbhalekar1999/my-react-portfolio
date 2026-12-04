@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, Building2, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Building2, Sparkles,ExternalLink } from 'lucide-react';
 import { PROJECT_CATEGORIES, PROJECTS } from '../../data/portfolioData';
 import RevealOnScroll from '../common/RevealOnScroll';
 import SectionHeading from '../common/SectionHeading';
