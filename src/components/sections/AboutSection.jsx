@@ -1,4 +1,3 @@
-import React from 'react';
 import { Award, GraduationCap, ExternalLink, UserCheck } from 'lucide-react';
 import { CERTIFICATIONS, EDUCATION, PROFILE } from '../../data/portfolioData';
 import RevealOnScroll from '../common/RevealOnScroll';

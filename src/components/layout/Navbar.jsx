@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Menu, X, Terminal } from 'lucide-react';
 import { NAV_LINKS, PROFILE } from '../../data/portfolioData';
 

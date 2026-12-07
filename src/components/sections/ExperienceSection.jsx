@@ -1,4 +1,3 @@
-import React from 'react';
 import { Briefcase, Calendar, CheckCircle2 } from 'lucide-react';
 import { EXPERIENCE } from '../../data/portfolioData';
 import RevealOnScroll from '../common/RevealOnScroll';
@@ -50,8 +49,8 @@ export default function ExperienceSection() {
                 </div>
 
                 <ul className="mt-5 space-y-3">
-                  {exp.achievements.map((point, i) => (
-                    <li key={i} className="flex items-start gap-3 text-sm sm:text-base text-slate-300">
+                  {exp.achievements.map((point) => (
+                    <li key={point} className="flex items-start gap-3 text-sm sm:text-base text-slate-300">
                       <CheckCircle2 className="h-4 w-4 text-cyan-400 shrink-0 mt-1" />
                       <span>{point}</span>
                     </li>

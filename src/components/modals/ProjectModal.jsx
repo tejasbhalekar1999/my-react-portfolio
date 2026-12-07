@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { X, CheckCircle2, Building2, Layers, Download } from 'lucide-react';
 
 export default function ProjectModal({ project, onClose }) {
@@ -22,12 +22,16 @@ export default function ProjectModal({ project, onClose }) {
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-project-title"
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm animate-fadeIn"
-      onClick={onClose}
+      className="fixed inset-0 z-50 flex items-center justify-center p-4"
     >
+      <button
+        type="button"
+        aria-label="Close project details"
+        onClick={onClose}
+        className="absolute inset-0 bg-black/75 backdrop-blur-sm animate-fadeIn"
+      />
       <div
-        onClick={(e) => e.stopPropagation()}
-        className="relative w-full max-w-2xl overflow-hidden rounded-2xl border border-slate-700/80 bg-[#0B0E1A] p-6 sm:p-8 shadow-2xl"
+        className="relative z-10 w-full max-w-2xl overflow-hidden rounded-2xl border border-slate-700/80 bg-[#0B0E1A] p-6 sm:p-8 shadow-2xl"
       >
         <div className={`absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r ${project.accent}`} />
 
@@ -75,8 +79,8 @@ export default function ProjectModal({ project, onClose }) {
             Key Contributions & Architecture
           </h4>
           <ul className="space-y-2.5">
-            {project.highlights.map((item, idx) => (
-              <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-300">
+            {project.highlights.map((item) => (
+              <li key={item} className="flex items-start gap-2.5 text-sm text-slate-300">
                 <CheckCircle2 className="h-4 w-4 text-cyan-400 shrink-0 mt-0.5" />
                 <span>{item}</span>
               </li>

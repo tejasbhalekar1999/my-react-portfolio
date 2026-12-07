@@ -1,5 +1,3 @@
-import React from 'react';
-
 export default function SectionHeading({ eyebrow, title, description }) {
   return (
     <div className="mb-12 max-w-2xl">

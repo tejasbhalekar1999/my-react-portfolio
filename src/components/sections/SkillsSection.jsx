@@ -1,4 +1,3 @@
-import React from 'react';
 import { Code2, Layers, ShieldCheck, Server, Sparkles } from 'lucide-react';
 import { SKILL_CATEGORIES } from '../../data/portfolioData';
 import RevealOnScroll from '../common/RevealOnScroll';

@@ -1,4 +1,3 @@
-import React from 'react';
 import { ArrowRight, Github, Linkedin, Mail, MapPin, Sparkles } from 'lucide-react';
 import { PROFILE } from '../../data/portfolioData';
 import { useTypewriter } from '../../hooks/useTypewriter';

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { NAV_LINKS } from './data/portfolioData';
 import { useScrollProgress } from './hooks/useScrollProgress';
 import ParticleCanvas from './components/effects/ParticleCanvas';

@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 export default function RevealOnScroll({ children, delay = 0, className = '' }) {
   const ref = useRef(null);

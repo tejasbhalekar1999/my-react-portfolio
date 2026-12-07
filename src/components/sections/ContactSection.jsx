@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Check, Copy, Github, Linkedin, Mail, MapPin, Phone } from 'lucide-react';
 import { PROFILE } from '../../data/portfolioData';
 import RevealOnScroll from '../common/RevealOnScroll';
@@ -7,14 +7,17 @@ import SpotlightCard from '../common/SpotlightCard';
 
 export default function ContactSection() {
   const [copiedField, setCopiedField] = useState('');
+  const [copyError, setCopyError] = useState('');
 
   const handleCopy = async (value, label) => {
     try {
       await navigator.clipboard.writeText(value);
       setCopiedField(label);
+      setCopyError('');
       setTimeout(() => setCopiedField(''), 2000);
     } catch {
       setCopiedField('');
+      setCopyError(`Unable to copy ${label}. Please copy it manually.`);
     }
   };
 
@@ -139,6 +142,9 @@ export default function ContactSection() {
             </SpotlightCard>
           </RevealOnScroll>
         </div>
+        <p role="status" aria-live="polite" className="mt-4 text-sm text-rose-300">
+          {copyError}
+        </p>
       </div>
     </section>
   );

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { ArrowUpRight, Building2, Sparkles } from 'lucide-react';
 import { PROJECT_CATEGORIES, PROJECTS } from '../../data/portfolioData';
 import RevealOnScroll from '../common/RevealOnScroll';
@@ -25,14 +25,14 @@ export default function ProjectsSection({ onSelectProject }) {
         </RevealOnScroll>
 
         {/* Category Filter Tabs */}
-        <div role="tablist" aria-label="Filter projects by category" className="mb-10 flex flex-wrap gap-2">
+        <div role="group" aria-label="Filter projects by category" className="mb-10 flex flex-wrap gap-2">
           {PROJECT_CATEGORIES.map((category) => {
             const active = selectedCategory === category;
             return (
               <button
                 key={category}
-                role="tab"
-                aria-selected={active}
+                type="button"
+                aria-pressed={active}
                 onClick={() => setSelectedCategory(category)}
                 className={`rounded-xl px-4 py-2 text-xs sm:text-sm font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 ${
                   active
@@ -51,8 +51,7 @@ export default function ProjectsSection({ onSelectProject }) {
           {filteredProjects.map((project, idx) => (
             <RevealOnScroll key={project.id} delay={idx * 90}>
               <SpotlightCard
-                onClick={() => onSelectProject(project)}
-                className="group cursor-pointer p-6 sm:p-7 h-full flex flex-col justify-between"
+                className="group p-6 sm:p-7 h-full flex flex-col justify-between"
               >
                 <div>
                   <div className={`h-1.5 w-16 rounded-full bg-gradient-to-r ${project.accent} mb-5`} />
@@ -98,10 +97,7 @@ export default function ProjectsSection({ onSelectProject }) {
 
                   <button
                     type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      onSelectProject(project);
-                    }}
+                    onClick={() => onSelectProject(project)}
                     className="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-400 group-hover:text-cyan-300"
                   >
                     Inspect Architecture & Contributions

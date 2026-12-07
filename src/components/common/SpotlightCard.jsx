@@ -1,11 +1,10 @@
-import React, { useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 
 export default function SpotlightCard({
   children,
   className = '',
   spotlightColor = 'rgba(6, 182, 212, 0.16)',
   enableTilt = true,
-  onClick,
 }) {
   const cardRef = useRef(null);
   const [position, setPosition] = useState({ x: 0, y: 0 });
@@ -37,7 +36,6 @@ export default function SpotlightCard({
   return (
     <div
       ref={cardRef}
-      onClick={onClick}
       onMouseMove={handleMouseMove}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}

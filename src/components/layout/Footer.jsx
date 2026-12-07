@@ -1,4 +1,3 @@
-import React from 'react';
 import { PROFILE } from '../../data/portfolioData';
 
 export default function Footer() {
