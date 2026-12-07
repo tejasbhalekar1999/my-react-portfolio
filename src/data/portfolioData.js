@@ -80,6 +80,7 @@ export const PROJECTS = [
     category: 'Banking & FinTech',
     featured: true,
     accent: 'from-cyan-500 to-blue-600',
+    liveUrl: 'https://netbanking.giftcity.indusind.bank.in/',
     shortDescription:
       'Accessible digital banking for international customers, with account servicing, beneficiary management, remittances, term deposits, statements, and nominee workflows.',
     overview:
@@ -92,12 +93,26 @@ export const PROJECTS = [
     tech: ['React', 'Next.js', 'TypeScript', 'Material UI', 'MobX', 'Axios', 'React Hook Form'],
   },
   {
+    id: 'indusind-netbanking',
+    title: 'IndusInd Bank NetBanking',
+    client: 'IndusInd Bank',
+    category: 'Banking & FinTech',
+    featured: false,
+    accent: 'from-blue-500 to-indigo-600',
+    liveUrl: 'https://indusnet.indusind.bank.in/login',
+    shortDescription: 'Retail online banking portal for IndusInd Bank customers.',
+    overview: 'Visit the official IndusInd Bank NetBanking portal.',
+    highlights: [],
+    tech: [],
+  },
+  {
     id: 'msme-banking',
     title: 'MSME Internet Banking Platform',
-    client: 'Enterprise Banking',
+    client: 'IndusInd Bank',
     category: 'Banking & FinTech',
     featured: true,
     accent: 'from-violet-500 to-indigo-600',
+    liveUrl: 'https://indiebiz.indusind.bank.in/',
     shortDescription:
       'Corporate internet banking for MSMEs, spanning onboarding, bill payments, remittances, lending, deposits, debit cards, service requests, and multi-level approvals.',
     overview:
@@ -110,16 +125,17 @@ export const PROJECTS = [
     tech: ['React 19', 'React Router', 'Redux Toolkit', 'Material UI', 'Axios', 'Formik', 'Jest', 'React Testing Library'],
   },
   {
-    id: 'axis-calculators',
-    title: 'Financial Calculators Suite',
-    client: 'Axis Bank',
+    id: 'hdfc-calculators',
+    title: 'HDFC Bank Financial Calculators',
+    client: 'HDFC Bank',
     category: 'Calculators & Housing',
     featured: false,
     accent: 'from-emerald-500 to-teal-600',
+    liveUrl: 'https://www.hdfc.bank.in/',
     shortDescription:
       'More than 10 customer-facing calculators for EMI, SIP, deposits, PPF, loan eligibility, APR, and tax benefits, with live INR results and interactive charts.',
     overview:
-      'Created responsive financial tools for Axis Bank enabling retail customers to model loans, investments, and tax savings in real time.',
+      'Created responsive financial tools for HDFC Bank enabling retail customers to model loans, investments, and tax savings in real time.',
     highlights: [
       'Created EMI, SIP, FD, RD, PPF, SSY, loan eligibility, APR, average balance, and tax benefit calculators.',
       'Added range sliders, date and account inputs, field validation, dynamic calculations, INR formatting, result tables, and responsive layouts.',
@@ -134,6 +150,7 @@ export const PROJECTS = [
     category: 'Calculators & Housing',
     featured: false,
     accent: 'from-amber-500 to-orange-600',
+    liveUrl: 'https://www.herohousingfinance.com/',
     shortDescription:
       'Multilingual housing-finance journeys for home loans and loans against property, supported by eligibility checks, EMI tools, enquiry forms, and PDF generation.',
     overview:
@@ -152,6 +169,7 @@ export const PROJECTS = [
     category: 'Corporate Web',
     featured: false,
     accent: 'from-sky-500 to-cyan-600',
+    liveUrl: 'https://www.idealake.com/',
     shortDescription:
       'Responsive corporate website built with Next.js and React, integrating a headless CMS for reusable layouts and dynamic content publishing.',
     overview:

@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { X, CheckCircle2, Building2, Layers, Download } from 'lucide-react';
+import { X, CheckCircle2, Building2, Layers, Download, ExternalLink } from 'lucide-react';
 
 export default function ProjectModal({ project, onClose }) {
   useEffect(() => {
@@ -61,48 +61,65 @@ export default function ProjectModal({ project, onClose }) {
             <X className="h-5 w-5" />
           </button>
         </div>
-        <a
-          href="/my-cv.pdf"
-          download
-          className="mt-4 inline-flex items-center gap-1.5 rounded-xl border border-cyan-500/30 bg-cyan-500/10 px-3 py-2 text-xs font-semibold text-cyan-300 hover:bg-cyan-500/20 transition"
-        >
-          Download My CV
-          <Download className="h-4 w-4" />
-        </a>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <a
+            href="/my-cv.pdf"
+            download
+            className="inline-flex items-center gap-1.5 rounded-xl border border-cyan-500/30 bg-cyan-500/10 px-3 py-2 text-xs font-semibold text-cyan-300 hover:bg-cyan-500/20 transition"
+          >
+            Download My CV
+            <Download className="h-4 w-4" />
+          </a>
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-800/60 px-3 py-2 text-xs font-semibold text-slate-200 hover:bg-slate-700 transition"
+            >
+              Visit live site
+              <ExternalLink className="h-4 w-4" />
+            </a>
+          )}
+        </div>
 
         <p className="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed">
           {project.overview}
         </p>
 
-        <div className="mt-6">
-          <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">
-            Key Contributions & Architecture
-          </h4>
-          <ul className="space-y-2.5">
-            {project.highlights.map((item) => (
-              <li key={item} className="flex items-start gap-2.5 text-sm text-slate-300">
-                <CheckCircle2 className="h-4 w-4 text-cyan-400 shrink-0 mt-0.5" />
-                <span>{item}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        <div className="mt-6 pt-5 border-t border-slate-800">
-          <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">
-            Technology Stack
-          </h4>
-          <div className="flex flex-wrap gap-2">
-            {project.tech.map((tech) => (
-              <span
-                key={tech}
-                className="rounded-lg border border-slate-700/80 bg-slate-900/90 px-3 py-1 text-xs font-medium text-cyan-300"
-              >
-                {tech}
-              </span>
-            ))}
+        {project.highlights.length > 0 && (
+          <div className="mt-6">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">
+              Key Contributions & Architecture
+            </h4>
+            <ul className="space-y-2.5">
+              {project.highlights.map((item) => (
+                <li key={item} className="flex items-start gap-2.5 text-sm text-slate-300">
+                  <CheckCircle2 className="h-4 w-4 text-cyan-400 shrink-0 mt-0.5" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
-        </div>
+        )}
+
+        {project.tech.length > 0 && (
+          <div className="mt-6 pt-5 border-t border-slate-800">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">
+              Technology Stack
+            </h4>
+            <div className="flex flex-wrap gap-2">
+              {project.tech.map((tech) => (
+                <span
+                  key={tech}
+                  className="rounded-lg border border-slate-700/80 bg-slate-900/90 px-3 py-1 text-xs font-medium text-cyan-300"
+                >
+                  {tech}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </div>
   );
