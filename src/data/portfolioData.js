@@ -100,10 +100,12 @@ export const PROJECTS = [
     featured: false,
     accent: 'from-blue-500 to-indigo-600',
     liveUrl: 'https://indusnet.indusind.bank.in/login',
-    shortDescription: 'Retail online banking portal for IndusInd Bank customers.',
-    overview: 'Visit the official IndusInd Bank NetBanking portal.',
+    shortDescription:
+      'Retail internet banking portal where IndusInd Bank customers access their online banking services.',
+    overview:
+      'Customer-facing retail banking portal built with React and Vite, using Material UI components and Emotion styling.',
     highlights: [],
-    tech: [],
+    tech: ['React', 'Vite', 'Material UI', 'Emotion'],
   },
   {
     id: 'msme-banking',
