@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowUpRight, Building2, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Building2, ExternalLink, Sparkles } from 'lucide-react';
 import { PROJECT_CATEGORIES, PROJECTS } from '../../data/portfolioData';
 import RevealOnScroll from '../common/RevealOnScroll';
 import SectionHeading from '../common/SectionHeading';
@@ -95,14 +95,27 @@ export default function ProjectsSection({ onSelectProject }) {
                     )}
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() => onSelectProject(project)}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-400 group-hover:text-cyan-300"
-                  >
-                    View Project Details
-                    <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                  </button>
+                  <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+                    <button
+                      type="button"
+                      onClick={() => onSelectProject(project)}
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-400 group-hover:text-cyan-300"
+                    >
+                      View Project Details
+                      <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    </button>
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-300 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
+                      >
+                        Visit live site
+                        <ExternalLink className="h-3.5 w-3.5" />
+                      </a>
+                    )}
+                  </div>
                 </div>
               </SpotlightCard>
             </RevealOnScroll>
