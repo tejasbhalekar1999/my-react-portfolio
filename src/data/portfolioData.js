@@ -184,7 +184,7 @@ export const PROJECTS = [
   },
   {
     id: 'interactive-react-portfolio',
-    title: 'Interactive Developer Portfolio',
+    title: 'Frontend Developer Portfolio',
     client: 'Tejas Bhalekar',
     category: 'Portfolio',
     featured: true,
