@@ -100,7 +100,7 @@ export default function ProjectsSection({ onSelectProject }) {
                     onClick={() => onSelectProject(project)}
                     className="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-400 group-hover:text-cyan-300"
                   >
-                    Inspect Architecture & Contributions
+                    View Project Details
                     <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </button>
                 </div>
