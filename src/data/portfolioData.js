@@ -81,7 +81,7 @@ export const PROJECTS = [
     featured: true,
     accent: 'from-cyan-500 to-blue-600',
     shortDescription:
-      'Enterprise international banking platform supporting account, beneficiary, remittance, term deposit, statement, and nominee workflows.',
+      'Accessible digital banking for international customers, with account servicing, beneficiary management, remittances, term deposits, statements, and nominee workflows.',
     overview:
       'Built end-to-end customer workflows for IndusInd Bank’s GIFT City digital banking portal using React, Next.js, and TypeScript with strict WCAG accessibility compliance.',
     highlights: [
@@ -99,7 +99,7 @@ export const PROJECTS = [
     featured: true,
     accent: 'from-violet-500 to-indigo-600',
     shortDescription:
-      'Comprehensive business banking suite covering onboarding, bill payments, remittance, lending, deposits, debit cards, and multi-level approvals.',
+      'Corporate internet banking for MSMEs, spanning onboarding, bill payments, remittances, lending, deposits, debit cards, service requests, and multi-level approvals.',
     overview:
       'Engineered modular React 19 workflows for MSME corporate banking operations, pairing Redux Toolkit state orchestration with automated unit tests.',
     highlights: [
@@ -117,7 +117,7 @@ export const PROJECTS = [
     featured: false,
     accent: 'from-emerald-500 to-teal-600',
     shortDescription:
-      'Interactive suite of 10+ financial planning calculators with real-time INR formatting, range sliders, and dynamic Highcharts visualizations.',
+      'More than 10 customer-facing calculators for EMI, SIP, deposits, PPF, loan eligibility, APR, and tax benefits, with live INR results and interactive charts.',
     overview:
       'Created responsive financial tools for Axis Bank enabling retail customers to model loans, investments, and tax savings in real time.',
     highlights: [
@@ -135,7 +135,7 @@ export const PROJECTS = [
     featured: false,
     accent: 'from-amber-500 to-orange-600',
     shortDescription:
-      'Multilingual housing finance platform with home loan journeys, eligibility checks, EMI calculators, and instant PDF generation.',
+      'Multilingual housing-finance journeys for home loans and loans against property, supported by eligibility checks, EMI tools, enquiry forms, and PDF generation.',
     overview:
       'Delivered a localized React web platform supporting home loans and loan-against-property applications across multiple Indian languages.',
     highlights: [
@@ -147,13 +147,13 @@ export const PROJECTS = [
   },
   {
     id: 'idealake-corporate',
-    title: 'Idealake Corporate Website',
+    title: 'Idealake Headless CMS Website',
     client: 'Idealake Technologies',
     category: 'Corporate Web',
     featured: false,
     accent: 'from-sky-500 to-cyan-600',
     shortDescription:
-      'High-performance corporate web presence powered by Next.js and Headless CMS APIs for decoupled dynamic content delivery.',
+      'Responsive corporate website built with Next.js and React, integrating a headless CMS for reusable layouts and dynamic content publishing.',
     overview:
       'Architected reusable page layouts and dynamic CMS-driven components in Next.js and React to streamline content publishing.',
     highlights: [
