@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { X, CheckCircle2, Building2, Layers, Download, ExternalLink } from 'lucide-react';
+import { X, CheckCircle2, Building2, Layers, ExternalLink } from 'lucide-react';
 
 export default function ProjectModal({ project, onClose }) {
   useEffect(() => {
@@ -61,27 +61,17 @@ export default function ProjectModal({ project, onClose }) {
             <X className="h-5 w-5" />
           </button>
         </div>
-        <div className="mt-4 flex flex-wrap gap-2">
+        {project.liveUrl && (
           <a
-            href="/my-cv.pdf"
-            download
-            className="inline-flex items-center gap-1.5 rounded-xl border border-cyan-500/30 bg-cyan-500/10 px-3 py-2 text-xs font-semibold text-cyan-300 hover:bg-cyan-500/20 transition"
+            href={project.liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-800/60 px-3 py-2 text-xs font-semibold text-slate-200 hover:bg-slate-700 transition"
           >
-            Download My CV
-            <Download className="h-4 w-4" />
+            Visit live site
+            <ExternalLink className="h-4 w-4" />
           </a>
-          {project.liveUrl && (
-            <a
-              href={project.liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-800/60 px-3 py-2 text-xs font-semibold text-slate-200 hover:bg-slate-700 transition"
-            >
-              Visit live site
-              <ExternalLink className="h-4 w-4" />
-            </a>
-          )}
-        </div>
+        )}
 
         <p className="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed">
           {project.overview}
